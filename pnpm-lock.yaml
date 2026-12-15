@@ -6,11 +6,11 @@ settings:
 
 dependencies:
   '@netlify/functions':
-    specifier: 6.1.2
-    version: 6.1.2
+    specifier: 6.2.0
+    version: 6.2.0
   sheets-as-an-api-functions:
     specifier: 0.6.3
-    version: 0.6.3(@netlify/functions@6.1.2)
+    version: 0.6.3(@netlify/functions@6.2.0)
 
 packages:
 
@@ -21,8 +21,8 @@ packages:
       '@netlify/runtime-utils': 3.1.0
     dev: false
 
-  /@netlify/functions@6.1.2:
-    resolution: {integrity: sha512-JTBCeefjypHueU+wlemiXSA69ZIaYw3dPOqOSDxLEZ7F0Pu3vZM+21GeIvJwjwbHMPKzzCpepmFSVK5YJ9AMDg==}
+  /@netlify/functions@6.2.0:
+    resolution: {integrity: sha512-aKbKyplGEHyXaemjXK/wFtomwduWfgXw5Ai4L0DL8muxMgFe0SP9McKO+cXSntoOosR6P7a7tnKG7piWYK9Cpg==}
     engines: {node: '>=22.12.0'}
     dependencies:
       '@netlify/cache': 4.2.2
@@ -293,13 +293,13 @@ packages:
       - '@node-rs/xxhash'
     dev: false
 
-  /sheets-as-an-api-functions@0.6.3(@netlify/functions@6.1.2):
+  /sheets-as-an-api-functions@0.6.3(@netlify/functions@6.2.0):
     resolution: {integrity: sha512-cUD9ZRdusnqLF24YfucBsgjXKJsTXgezQ5fmbBGsXiqaqCIdCVQYNrKivw7tNgzE20gq+XecObVJ18Uedy3dlg==}
     engines: {node: 24.14.1}
     peerDependencies:
       '@netlify/functions': 5.1.5
     dependencies:
-      '@netlify/functions': 6.1.2
+      '@netlify/functions': 6.2.0
       axios: 1.13.6
       change-case: 5.4.4
       qs: 6.15.0
